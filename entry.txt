@@ -1,0 +1,4 @@
+Name: One Tile Late
+Hook: You build the railway one tile ahead of a train that never brakes, and every wagon it hauls is your next piece of track.
+Core loop: In 90-second runs, lay 3 tiles, route the train through a depot to convert coal into junctions and bridges, then choose which wagon to sacrifice when the line forks.
+Why replay: 12 depot recipes, 40 cargo types, and terrain seeds recombine; derailed trains stay as ruins on that valley's map, unlocking ghost routes, so run 100 is haunted by your first 99 mistakes. Daily valleys share one seed worldwide, so rivals race the same haunted map.
